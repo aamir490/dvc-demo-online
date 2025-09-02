@@ -29,7 +29,7 @@ print(df.head(5))
 # -----------------------------
 df = df.iloc[:, 3:]                        # Keep only columns from index 3 onwards
 df = df[df['Length of Membership'] > 1]    # Filter rows with membership length > 1
-df.drop(columns=['Avg. Session Length'], inplace=True)  # Drop unnecessary column
+df.drop(columns=['Avg. Session Length', 'Yearly Amount Spent'], inplace=True)  # Drop unnecessary column
 
 # -----------------------------
 # Save cleaned dataset
